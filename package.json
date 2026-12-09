@@ -16,10 +16,10 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "knip": "^6.38.0",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.85.0",
-    "oxlint-tsgolint": "^7.0.2003",
+    "knip": "^6.50.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "tsdown": "^0.23.7",
     "typescript": "catalog:"
   },
