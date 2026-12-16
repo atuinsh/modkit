@@ -16,11 +16,11 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "knip": "^6.38.0",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.85.0",
-    "oxlint-tsgolint": "^7.0.2003",
-    "tsdown": "^0.23.7",
+    "knip": "^6.54.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsdown": "^0.23.9",
     "typescript": "catalog:"
   },
   "devEngines": {
