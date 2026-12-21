@@ -36,7 +36,7 @@ export class Clipboard {
     const [command, ...args] = this.#command ?? []
     if (command === undefined) return NO_CLIPBOARD
     try {
-      const child = spawn(command, args, { stdio: ['pipe', 'ignore', 'ignore'] })
+      const child = spawn(command, args, { stdio: ['pipe', 'ignore', 'ignore'], windowsHide: true })
       // A clipboard tool that exits before it reads, as one with no display to reach, breaks the
       // pipe; its exit code says so below.
       child.stdin.on('error', () => undefined)
