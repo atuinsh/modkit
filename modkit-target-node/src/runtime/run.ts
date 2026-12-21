@@ -36,6 +36,7 @@ async function execFileRaw({
       ...(signal !== undefined && { signal }),
       encoding: 'utf8',
       maxBuffer: MAX_OUTPUT_BYTES,
+      windowsHide: true,
     },
     (...[error, stdout, stderr]) => {
       if (error !== null) {

@@ -66,6 +66,7 @@ async function spawnServer({
     cwd: server.cwd,
     env: { ...process.env, ...server.env },
     stdio: ['pipe', 'pipe', 'ignore'],
+    windowsHide: true,
   })
   // Absorb any late `error` event if `once` detaches its listener on abort before spawn settles.
   child.on('error', () => undefined)
