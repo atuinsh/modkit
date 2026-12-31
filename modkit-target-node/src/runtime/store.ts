@@ -90,9 +90,11 @@ export class FileStore implements Store, Disposable {
           .entries()
           .map(([name, held]) => [name, { tag: this.#tags[name], value: held.value }]),
       )
-      // Written beside and renamed over, so a crash mid-write leaves the last whole file.
-      writeFileSync(`${this.#path}.tmp`, JSON.stringify(tagged))
-      renameSync(`${this.#path}.tmp`, this.#path)
+      // Written beside and renamed over, so a crash mid-write leaves the last whole file. Named by
+      // process: Codex runs a server for each subagent, all on the root session's file.
+      const temporary = `${this.#path}.${process.pid}.tmp`
+      writeFileSync(temporary, JSON.stringify(tagged))
+      renameSync(temporary, this.#path)
     } catch (error) {
       this.#report({ phase: 'render', error })
     }
